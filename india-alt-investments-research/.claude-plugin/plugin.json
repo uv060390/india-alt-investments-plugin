@@ -1,0 +1,7 @@
+{
+  "name": "india-alt-investments-research",
+  "version": "0.1.0",
+  "description": "Transferable Indian alternative-investments research agent covering Metals (gold/silver: SGB/ETF/physical/MCX), Debt (G-Secs & SDLs, corporate bonds & credit, debt funds), and Water (Indian water/infra equity thesis & basket). Runs on FREE sources (RBI/CCIL/FBIL/AMFI/IBJA/MCX/WGC/NSE/rating agencies) with OPTIONAL DPAPI-secured paid logins (Value Research, Trendlyne). Emits a structured per-subject artifact for downstream agents.",
+  "author": { "name": "Utkarsh Vaibhav" },
+  "keywords": ["alternative-investments", "india", "metals", "debt", "water", "agent", "research"]
+}

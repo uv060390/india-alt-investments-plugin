@@ -1,0 +1,15 @@
+{
+  "name": "utkarsh-alt-investments",
+  "owner": { "name": "Utkarsh Vaibhav" },
+  "metadata": {
+    "description": "Marketplace hosting the India alternative-investments research plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "india-alt-investments-research",
+      "source": "./india-alt-investments-research",
+      "description": "Transferable Indian alt-investments research: Metals, Debt, and Water (water/infra equity thesis); free-source backbone + optional DPAPI-secured Value Research/Trendlyne logins; structured per-subject output for downstream agents."
+    }
+  ]
+}
