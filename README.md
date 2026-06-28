@@ -2,10 +2,12 @@
 
 A single-plugin marketplace hosting **`india-alt-investments-research`**: a transferable Indian
 alternatives-sleeve research agent covering **Metals** (gold/silver: SGB/ETF/physical/MCX),
-**Debt** (G-Secs & SDLs, corporate bonds & credit, debt funds), and **Water** (Indian water/infra
-equity thesis & basket). Free-source backbone (RBI/CCIL/FBIL/AMFI/IBJA/MCX/WGC/NSE/rating agencies)
-with optional DPAPI-secured Value Research / Trendlyne logins. Emits a structured per-subject
-artifact for downstream agents.
+**Debt** (G-Secs & SDLs, corporate bonds & credit, debt funds), and **Emerging Natural Resources**
+(a live global scan of upcoming resource themes — lithium, rare earths, uranium, copper, hydrogen,
+carbon credits, water, etc. — mapped to instrument availability in India and the means to invest:
+domestic proxy / international FoF / LRS / GIFT City / MCX). Free-source backbone
+(RBI/CCIL/FBIL/AMFI/IBJA/MCX/WGC/NSE/rating agencies + live web research) with optional DPAPI-secured
+Value Research / Trendlyne logins. Emits a structured per-subject artifact for downstream agents.
 
 ## Install (recipient)
 

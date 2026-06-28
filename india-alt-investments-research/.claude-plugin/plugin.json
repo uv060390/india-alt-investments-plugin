@@ -1,7 +1,7 @@
 {
   "name": "india-alt-investments-research",
   "version": "0.1.0",
-  "description": "Transferable Indian alternative-investments research agent covering Metals (gold/silver: SGB/ETF/physical/MCX), Debt (G-Secs & SDLs, corporate bonds & credit, debt funds), and Water (Indian water/infra equity thesis & basket). Runs on FREE sources (RBI/CCIL/FBIL/AMFI/IBJA/MCX/WGC/NSE/rating agencies) with OPTIONAL DPAPI-secured paid logins (Value Research, Trendlyne). Emits a structured per-subject artifact for downstream agents.",
+  "description": "Transferable Indian alternative-investments research agent covering Metals (gold/silver: SGB/ETF/physical/MCX), Debt (G-Secs & SDLs, corporate bonds & credit, debt funds), and Emerging Natural Resources (live global scan of upcoming resource themes — lithium, rare earths, uranium, copper, hydrogen, carbon credits, water, etc. — mapped to instrument availability in India and the means to invest: domestic proxy / international FoF / LRS / GIFT City / MCX). Runs on FREE sources (RBI/CCIL/FBIL/AMFI/IBJA/MCX/WGC/NSE/rating agencies + live web research) with OPTIONAL DPAPI-secured paid logins (Value Research, Trendlyne). Emits a structured per-subject artifact for downstream agents.",
   "author": { "name": "Utkarsh Vaibhav" },
-  "keywords": ["alternative-investments", "india", "metals", "debt", "water", "agent", "research"]
+  "keywords": ["alternative-investments", "india", "metals", "debt", "natural-resources", "commodities", "agent", "research"]
 }

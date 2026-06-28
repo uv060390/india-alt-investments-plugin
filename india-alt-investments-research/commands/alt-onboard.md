@@ -8,7 +8,7 @@ Do this:
 
 1. Launch the `india-alt-investments-research` agent.
 2. Have it check its memory for an existing `onboarding-profile`. If found, tell me I'm already set up and stop.
-3. If not found, run the interview: ask which sleeves I want active — **Metals** (gold/silver: SGB/ETF/physical/MCX), **Debt** (G-Sec+SDL / corporate bonds & credit / debt funds), **Water** (Indian water/infra equity thesis & basket) — plus my objective (income / hedge / diversification), risk tolerance, and any current exposure.
+3. If not found, run the interview: ask which sleeves I want active — **Metals** (gold/silver: SGB/ETF/physical/MCX), **Debt** (G-Sec+SDL / corporate bonds & credit / debt funds), **Emerging Natural Resources** (live global scan of upcoming resource themes → India instrument availability → means to invest) — plus my objective (income / hedge / diversification / thematic growth), risk tolerance, whether I'll use the **LRS route** for direct global instruments or want India-domiciled only, and any current exposure.
 4. **Paid platforms are OPTIONAL.** Ask whether I have **Value Research** and/or **Trendlyne**. For each I have, collect the **login URL + username**, then tell me to store the password securely **in my own terminal** (never in this chat) by running:
    ```
    powershell -File "${CLAUDE_PLUGIN_ROOT}/scripts/iai-store-credential.ps1" -Platform <valueresearch|trendlyne> -Username <my-login> -LoginUrl <url>
